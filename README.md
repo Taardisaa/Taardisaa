@@ -11,8 +11,7 @@
 
 - 🤝 I'm looking for help with **agent design**
 
-- 💬 Ask me about **reverse engineering, binary analysis, decompilation, symbolic execution, and vulnerability analysis
-**
+- 💬 Ask me about **reverse engineering, binary analysis, decompilation, symbolic execution, and vulnerability analysis**
 
 - 📫 How to reach me **taardisaa@gmail.com**
 
