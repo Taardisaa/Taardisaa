@@ -6,8 +6,7 @@
 
 - 🌱 I'm currently learning **reinforcement learning, LLM agents, and scalable research infrastructure for software analysis**
 
-- 👯 I'm looking to collaborate on **software security, reverse engineering, binary analysis, decompilation, and LLM-for-security research
-**
+- 👯 I'm looking to collaborate on **software security, reverse engineering, binary analysis, decompilation, and LLM-for-security research**
 
 - 🤝 I'm looking for help with **agent design**
 
